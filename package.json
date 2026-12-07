@@ -3,6 +3,10 @@
   "version": "1.0.2",
   "description": "Reusable Vue 3 UI components, API client, Pinia stores, and i18n helpers for Autum Stack Py",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hafael/stack-py-vue.git"
+  },
   "type": "module",
   "main": "./dist/autum-vue.umd.cjs",
   "module": "./dist/autum-vue.js",
